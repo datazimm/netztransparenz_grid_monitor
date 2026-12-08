@@ -3,8 +3,8 @@
   "name": "Netztransparenz Grid Monitor",
   "codeowners": [],
   "config_flow": true,
-  "documentation": "https://github.com/DEIN-GITHUB-NAME/netztransparenz-grid-monitor",
-  "issue_tracker": "https://github.com/DEIN-GITHUB-NAME/netztransparenz-grid-monitor/issues",
+  "documentation": "https://github.com/datazimm/netztransparenz-grid-monitor",
+  "issue_tracker": "https://github.com/datazimm/netztransparenz-grid-monitor/issues",
   "iot_class": "cloud_polling",
   "version": "0.1.1",
   "requirements": []
