@@ -46,7 +46,7 @@ Die API liefert die Ampel als JSON-Array mit `From`, `To`, `Value`. API-Tokens s
 ## Beispielautomation
 Nach dem ersten erfolgreichen Abruf den tatsächlichen Ampel-Rohwert unter Entwicklerwerkzeuge → Zustände prüfen und den Trigger ggf. anpassen:
 
-`yaml-code:
+```yaml-code:
 alias: Netztransparenz - rote NRV-Ampel
 triggers:
   - trigger: state
@@ -58,5 +58,5 @@ actions:
       title: "Stromnetz-Warnung"
       message: "Die NRV-Saldo-Ampel meldet eine rote positive Systemunterdeckung. Offizielle ÜNB-Meldungen prüfen."
 mode: single
-`
+```
 
