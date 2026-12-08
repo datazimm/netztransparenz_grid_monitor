@@ -43,9 +43,6 @@ Die tatsächlichen Entity-IDs können in Home Assistant abweichen bzw. umbenannt
 
 Die API liefert die Ampel als JSON-Array mit `From`, `To`, `Value`. API-Tokens sind laut Dokumentation eine Stunde gültig. Die API hat IP-bezogene Zugriffslimits (max. 2 Requests/Sekunde); diese Integration fragt mit 60 Sekunden Abstand ab.
 
-## Sicherheit
-Zugangsdaten niemals in GitHub, YAML-Beispiele, Screenshots oder öffentliche Issue-Tracker schreiben. Da zuvor Zugangsdaten in einem Chat offengelegt wurden, bereits geteilte Secrets vor dem produktiven Einsatz widerrufen/erneuern und das Portalpasswort ändern.
-
 ## Beispielautomation
 Nach dem ersten erfolgreichen Abruf den tatsächlichen Ampel-Rohwert unter Entwicklerwerkzeuge → Zustände prüfen und den Trigger ggf. anpassen:
 
@@ -63,9 +60,3 @@ actions:
 mode: single
 ```
 
-## Vor öffentlicher Veröffentlichung
-- API mit echten, neu erzeugten Zugangsdaten testen.
-- Live-Enums und tatsächliche Health-Antwort prüfen.
-- Tests, Reauth-Flow, Diagnosedaten und Übersetzungen ergänzen.
-- `hassfest` und HACS-Validierung ausführen.
-- GitHub-URLs im Manifest durch die echte Repository-Adresse ersetzen.
