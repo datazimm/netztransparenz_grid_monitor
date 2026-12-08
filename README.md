@@ -1,5 +1,9 @@
 # Netztransparenz Grid Monitor – Home Assistant / HACS
 
+Der Netztransparenz Grid Monitor ist ein Überwachungswerkzeug für deutsche Stromnetze im Verbund von netztransparenz.de, also der deutschen Übertragungsnetzbetreiber (ÜNB). Die Plattform netztransparenz.de wird gemeinsam von ihnen herausgegeben und betrieben. Es handelt sich also nicht um einen privaten Datenanbieter oder ein unabhängiges Energieportal.
+
+Die Integration dient dazu, die aktuelle Netzstabilität im Stromnetz über die API von netztransparenz .de transparent darzustellen.
+
 Community-Prototyp für die offizielle Netztransparenz-WebAPI.
 
 ## Umfang in Version 0.1.0
