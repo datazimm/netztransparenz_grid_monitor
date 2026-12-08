@@ -5,7 +5,7 @@ Community-Prototyp für die offizielle Netztransparenz-WebAPI.
 ## Umfang in Version 0.1.0
 - OAuth 2.0 Client-Credentials
 - Token-Erneuerung vor Ablauf
-- NRV-Saldo-Ampel (`GET /api/v1/data/Trafficlight`)
+- Auslesen der Werte der NRV-Saldo-Ampel (`GET /api/v1/data/Trafficlight`)
 - API-Healthcheck (`GET /api/v1/health`)
 - Sensoren für Ampelwert, Einstufung, Intervall und API-Status
 - Binärsensor für positive NRV-Signale
